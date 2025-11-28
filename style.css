@@ -1,0 +1,475 @@
+/* ===== General ===== */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+h1,
+h2,
+h3 {
+  margin: 0 0 15px;
+}
+section {
+  padding: 100px 20px;
+  text-align: center;
+}
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.btn {
+  background: #ff5f00;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 10px;
+  margin-top: 15px;
+  display: inline-block;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background: #e65c00;
+}
+
+/* ===== Headers ===== */
+.big-header,
+.small-header {
+  width: 100%;
+  color: #fff;
+  transition: all 0.3s;
+}
+.big-header {
+  background: #ff5f00;
+  padding: 80px 0;
+}
+.small-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #ff5f00;
+  padding: 15px 0;
+  display: none;
+  z-index: 999;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.big-header .container,
+.small-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+.big-header nav a,
+.small-header nav a {
+  margin-left: 20px;
+  color: #fff;
+  font-weight: bold;
+}
+#darkToggle {
+  background: #fff;
+  color: #ff5f00;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ===== Hero Section ===== */
+.hero img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  display: block;
+  margin: 20px auto 0;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* ===== Boxes ===== */
+.featureBox,
+.serviceBox,
+.projectBox,
+.statBox,
+.pricing-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+  width: 250px;
+}
+
+/* ===== Stats ===== */
+.stats-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+/* ===== Portfolio ===== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.project-card:hover img {
+  transform: scale(1.05);
+}
+
+.project-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.project-info h3 {
+  margin-bottom: 10px;
+}
+
+.project-info p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Dark Mode */
+body.dark .project-card {
+  background: #2c2c2c;
+}
+
+body.dark .project-info p {
+  color: #ccc;
+}
+
+/* ===== FAQ ===== */
+.faq-box {
+  max-width: 800px;
+  margin: auto;
+  text-align: left;
+}
+
+.faq-item {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s;
+}
+
+.faq-item h3 {
+  margin: 0;
+}
+
+.faq-item p {
+  display: none;
+  margin-top: 10px;
+  color: #555;
+}
+
+.faq-item.active p {
+  display: block;
+}
+
+body.dark .faq-item {
+  background: #2c2c2c;
+}
+
+body.dark .faq-item p {
+  color: #ccc;
+}
+
+/* ===== Pricing ===== */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.pricing-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.pricing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.pricing-card.popular {
+  border: 2px solid #ff5f00;
+}
+
+.pricing-card h3 {
+  margin-bottom: 10px;
+}
+
+.pricing-card .price {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #ff5f00;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.pricing-card ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Dark Mode */
+body.dark .pricing-card {
+  background: #2c2c2c;
+}
+
+body.dark .pricing-card ul li {
+  color: #ccc;
+}
+
+body.dark .pricing-card .price {
+  color: #ff8c42;
+}
+
+/* ===== Contact ===== */
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+#contact input,
+#contact textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  font-size: 16px;
+}
+#contact button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #ff5f00;
+  color: #fff;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-card p {
+  font-style: italic;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.testimonial-card h4 {
+  font-weight: bold;
+  color: #ff5f00;
+  margin: 0;
+}
+
+/* Dark Mode */
+body.dark .testimonial-card {
+  background: #2c2c2c;
+}
+
+body.dark .testimonial-card p {
+  color: #ccc;
+}
+
+body.dark .testimonial-card h4 {
+  color: #ff8c42;
+}
+
+/* ===== Footer ===== */
+footer {
+  padding: 40px 20px;
+  background: #222;
+  color: #fff;
+  text-align: center;
+}
+
+/* ===== WhatsApp ===== */
+.whatsappBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #25d366;
+  color: #fff;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* ===== Dark Mode ===== */
+body.dark {
+  background: #121212;
+  color: #ddd;
+}
+body.dark .big-header,
+body.dark .small-header {
+  background: #1f1f1f;
+}
+body.dark .featureBox,
+body.dark .serviceBox,
+body.dark .projectBox,
+body.dark .statBox,
+body.dark .pricing-box,
+body.dark .faq-item {
+  background: #2c2c2c;
+  color: #fff;
+}
+
+/* ===== Scroll Animation ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ===== CTA Section ===== */
+.cta-section {
+  background: #ff5f00;
+  padding: 80px 20px;
+  color: #fff;
+  text-align: center;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 900px;
+  margin: 80px auto;
+}
+
+.cta-section h2 {
+  margin-bottom: 15px;
+  font-size: 32px;
+}
+
+.cta-section p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.cta-section .btn {
+  background: #fff;
+  color: #ff5f00;
+  font-weight: bold;
+  padding: 15px 30px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.cta-section .btn:hover {
+  background: #f1f1f1;
+}
+
+/* Dark Mode */
+body.dark .cta-section {
+  background: #1f1f1f;
+  color: #fff;
+}
+
+body.dark .cta-section .btn {
+  background: #fff;
+  color: #1f1f1f;
+}
+
+/* ===== Footer ===== */
+footer {
+  padding: 40px 20px;
+  background: #222;
+  color: #fff;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.footer-links {
+  margin-top: 20px;
+}
+
+.footer-links a {
+  margin: 0 15px;
+  color: #ddd;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ff5f00;
+}
+
+body.dark footer {
+  background: #111;
+  color: #ddd;
+}
